@@ -1,0 +1,6 @@
+- JavaScript/TypeScript
+  - We can include: “If you are new to JS/TS, here’s where to go"
+- React knowledge
+  - We can include: “If you are new, here’s where to go"
+- Github Account / Experience with Git (for OSS contribution)
+- [PPBL 2023 module 100](https://plutuspbl.io/modules/100/)
