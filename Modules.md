@@ -16,10 +16,8 @@
     - I can use Mesh to connect a CIP-30 compliant wallet to an application.
     - I can see information about my wallet /
     - I can create a list of my assets on the web page… (reword)
-    
-    Mini project: build your own wallet connect UI component
-    
-    Mini project: Asset Gallery
+    - Mini project: build your own wallet connect UI component
+    - Mini project: Asset Gallery
     
 - 102: Mesh React
     
@@ -38,9 +36,14 @@
 - 202: Minting
     - I can mint tokens and I understand assets’ policy ID, name and metadata
 - 203: Multi-Sig
-    With backend server
-    
+    - I can create multi-sig transactions to 
 - 204: Interact Smart Contract
+    - I can 
 - 205: Staking
+    - I can 
 - 206: Wallet Verification + Message Signing
+    - I can 
+    mini project: 
 - 207: App Wallet
+    - I can use the App Wallet to sign transactions
+    - mini project: multi-sig wallet?
