@@ -1,33 +1,40 @@
 # Onboarding
 
-- 100: Get started
+## Module 100: Get started
+Here is a checklist of what you will need to know in order to participate in Mesh PBL. 
+- [ ] I have a Cardano Browser wallet extension installed on my computer.
+- [ ] I have NodeJS installed on my local computer.
+- [ ] I have some experience developing with React.
+- [ ] I can add Mesh to a new Project.
+
+### Mini Project: Do this -- https://meshjs.dev/guides/nextjs -- we'll be using NextJS as the example in this course.
+- If you want to use another framework, you can follow the mini-guides here: https://meshjs.dev/migration-manual-installation
+- Helpful stuff to know: Markdown, Git (more on these later)
+
+### Module 100: Links
+- Cardano Browser Wallets (for example PPBL Module 100)
+- About NodeJS + Link to Tutorial
+- About React + Link to Tutorials about key concepts: [useState, useEffect, conditional rendering, children, props] about React.
+
+> Narrative (move to another file): Here’s the stack we’re using We’re using NextJS (for now! — later, App Wallet is more general. also, other dev frameworks might be added to course - this is an example of how community can contribute to further maintenance/development of Mesh PBL)
+
+
+## Module 101: Browser Wallet Integration
+- I can use Mesh to connect a [CIP-30](https://cips.cardano.org/cips/cip30/) compliant wallet to a decentralized application.
+- I can see information about my wallet in my web browser.
+- I can build a component that lists the assets in my browser wallet.
+
+### Assignments
+- Mini project: Build your own wallet connect UI component
+- Mini project: Build an Asset Gallery
     
-    *Here’s the stack we’re using (ref pre-reqs) - We’re using NextJS (for now! — later, App Wallet is more general. also, other dev frameworks might be added to course - this is an example of how community can contribute to further maintenance/development of Mesh PBL) —* PREREQ’s (see above) Do module PPBL 100, etc?
-    
-    - I can Set up the Dev Environment that I’ll use in Mesh PBL
-    - I have a Cardano Browser wallet installed (covered in PPBL 100)
-    - I have NodeJS installed on my local computer
-    - I can …something with Git
-    - I can / am familiar with Markdown.
-    - I can add Mesh to a new Project
-        - https://meshjs.dev/migration-manual-installation
-        - https://meshjs.dev/guides/nextjs
-- 101: Browser Wallet Integration
-    - I can use Mesh to connect a CIP-30 compliant wallet to an application.
-    - I can see information about my wallet /
-    - I can create a list of my assets on the web page… (reword)
-    - Mini project: build your own wallet connect UI component
-    - Mini project: Asset Gallery
-    
-- 102: Mesh React
-    
-    *******Convenience — now that you built a wallet connect component, let’s look at how @mesh/react helps!*******
-    
-    - I can
-    - Context
-    - Wallet Hooks
-    - Other hooks
-    - Distinguish between `core` and `react`
+## Module 102: Mesh React
+*******Convenience — now that you built a wallet connect component, let’s look at how @mesh/react helps!*******
+- I can
+- Context
+- Wallet Hooks
+- Other hooks, like `useAddress`
+- Distinguish between `core` and `react`
 
 # Building Background Knowledge (BBK)
 
