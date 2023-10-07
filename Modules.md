@@ -29,11 +29,16 @@ Here is a checklist of what you will need to know in order to participate in Mes
 - Mini project: Build an Asset Gallery
     
 ## Module 102: Mesh React
-*******Convenience — now that you built a wallet connect component, let’s look at how @mesh/react helps!*******
-- I can
-- Context
-- Wallet Hooks
-- Other hooks, like `useAddress`
+
+****Convenience — now that you built a wallet connect component, let’s look at how @mesh/react helps!****
+
+- I can interact with connected wallet in context using the components in the Wallet Hooks
+- I Can connect or disconnect wallet using `useWallet` component
+- I can get a list of wallets installed in the browser using the `useWalletList` component
+- I can get the connected wallet address using `useAddress` component
+- I can get a list of assets or tokens in connected wallets using `useAssets` component
+- I can get information regarding the amount of ADA in lovelace in the connected wallet using `useLovelace` component
+- I can get information about the connected wallet network using `useNetwork` component
 - Distinguish between `core` and `react`
 
 # Building Background Knowledge (BBK)
