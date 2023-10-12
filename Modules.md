@@ -36,13 +36,15 @@ Here is a checklist of what you will need to know in order to participate in Mes
 
 ****Convenience — now that you built a wallet connect component, let’s look at how @mesh/react helps!****
 
-- I can interact with connected wallet in context using the components in the Wallet Hooks
-- I Can connect or disconnect wallet using `useWallet` component
-- I can get a list of wallets installed in the browser using the `useWalletList` component
-- I can get the connected wallet address using `useAddress` component
-- I can get a list of assets or tokens in connected wallets using `useAssets` component
-- I can get information regarding the amount of ADA in lovelace in the connected wallet using `useLovelace` component
-- I can get information about the connected wallet network using `useNetwork` component
+- 102.1 I can set up Mesh Provider so that I can use Mesh React Components and Hooks.
+
+
+- 102.2 I can connect or disconnect wallet using `useWallet` component
+- 102.3 I can get a list of wallets installed in the browser using the `useWalletList` component
+- 102.4 I can get the connected wallet address using `useAddress` component
+- 102.5 I can get a list of assets or tokens in connected wallets using `useAssets` component
+- 102.6 I can get information regarding the amount of ADA in lovelace in the connected wallet using `useLovelace` component
+- 102.7 I can get information about the connected wallet network using `useNetwork` component
 - Distinguish between `core` and `react`
 
 # Building Background Knowledge (BBK)
