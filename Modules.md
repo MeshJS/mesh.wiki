@@ -5,11 +5,12 @@ Here is a checklist of what you will need to know in order to participate in Mes
 
 > Note: we are using SLTs as pre-requisites in this Module 100
 
-- [ ] I have a Cardano Browser wallet extension installed on my computer.
-- [ ] I have NodeJS installed on my local computer.
-- [ ] I have some experience developing with React. (wordsmith this one)
-- [ ] I can add Mesh to a new Project.
-- [ ] (is TS a prereq?)
+> Describe pre-reqs: You need to know about Transactions and UTxOs. If you don't have this basic knowledge, check out Plutus PBL. Throughout this course, we will link to specific lesson in Plutus PBL to help you learn more about concepts...
+
+- 100.1 I have a Cardano Browser wallet extension installed on my computer.
+- 100.2 I have NodeJS installed on my local computer.
+- 100.3 I am familiar with some essentials of the React framework, like components, props, and hooks.
+- 100.4 I can integrate Mesh into a new Project.
 
 ### Mini Project: Do this -- https://meshjs.dev/guides/nextjs -- we'll be using NextJS as the example in this course.
 - If you want to use another framework, you can follow the mini-guides here: https://meshjs.dev/migration-manual-installation
@@ -24,9 +25,9 @@ Here is a checklist of what you will need to know in order to participate in Mes
 
 
 ## Module 101: Browser Wallet Integration
-- I can use Mesh to connect a [CIP-30](https://cips.cardano.org/cips/cip30/) compliant wallet to a decentralized application.
-- I can see information about my wallet in my web browser.
-- I can build a component that lists the assets in my browser wallet.
+- 101.1: I can use Mesh to connect a [CIP-30](https://cips.cardano.org/cips/cip30/) compliant wallet to a decentralized application.
+- 101.2: I can see information about my wallet in my web browser.
+- 101.3: I can build a component that lists the assets in my browser wallet.
 
 ### Assignments
 - Mini project: Build your own wallet connect UI component
@@ -37,15 +38,11 @@ Here is a checklist of what you will need to know in order to participate in Mes
 ****Convenience — now that you built a wallet connect component, let’s look at how @mesh/react helps!****
 
 - 102.1 I can set up Mesh Provider so that I can use Mesh React Components and Hooks.
-
-
-- 102.2 I can connect or disconnect wallet using `useWallet` component
-- 102.3 I can get a list of wallets installed in the browser using the `useWalletList` component
-- 102.4 I can get the connected wallet address using `useAddress` component
-- 102.5 I can get a list of assets or tokens in connected wallets using `useAssets` component
-- 102.6 I can get information regarding the amount of ADA in lovelace in the connected wallet using `useLovelace` component
-- 102.7 I can get information about the connected wallet network using `useNetwork` component
-- Distinguish between `core` and `react`
+- 102.2 I can connect or disconnect wallet using `useWallet` hook.
+- 102.3 I can get the connected wallet address using `useAddress` hook.
+- 102.4 I can get a list of assets or tokens in connected wallets using `useAssets` hook.
+- 102.5 I can get information regarding the amount of ADA in lovelace in the connected wallet using `useLovelace` hook.
+- 102.6 I can get information about the connected wallet network using `useNetwork` hook.
 
 # Building Background Knowledge (BBK)
 
