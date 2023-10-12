@@ -5,6 +5,8 @@ Here is a checklist of what you will need to know in order to participate in Mes
 
 > Note: we are using SLTs as pre-requisites in this Module 100
 
+> Note: can pull content from PPBL 305
+
 > Describe pre-reqs: You need to know about Transactions and UTxOs. If you don't have this basic knowledge, check out Plutus PBL. Throughout this course, we will link to specific lesson in Plutus PBL to help you learn more about concepts...
 
 - 100.1 I have a Cardano Browser wallet extension installed on my computer.
