@@ -2,6 +2,9 @@
 
 ## Module 100: Get started
 Here is a checklist of what you will need to know in order to participate in Mesh PBL. 
+
+> Note: we are using SLTs as pre-requisites in this Module 100
+
 - [ ] I have a Cardano Browser wallet extension installed on my computer.
 - [ ] I have NodeJS installed on my local computer.
 - [ ] I have some experience developing with React.
