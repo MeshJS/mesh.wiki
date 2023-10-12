@@ -7,8 +7,9 @@ Here is a checklist of what you will need to know in order to participate in Mes
 
 - [ ] I have a Cardano Browser wallet extension installed on my computer.
 - [ ] I have NodeJS installed on my local computer.
-- [ ] I have some experience developing with React.
+- [ ] I have some experience developing with React. (wordsmith this one)
 - [ ] I can add Mesh to a new Project.
+- [ ] (is TS a prereq?)
 
 ### Mini Project: Do this -- https://meshjs.dev/guides/nextjs -- we'll be using NextJS as the example in this course.
 - If you want to use another framework, you can follow the mini-guides here: https://meshjs.dev/migration-manual-installation
