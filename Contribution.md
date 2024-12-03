@@ -1,5 +1,0 @@
-- Writing, and revising Mesh Guides and docs
-- Contributing to Mesh Core itself
-- Building examples / templates
-- Integrate with new providers
-- Build UI components (including for other stacks)
